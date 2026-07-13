@@ -1,0 +1,4 @@
+dataset/
+fruit_quality_model.keras
+__pycache__/
+*.pyc
